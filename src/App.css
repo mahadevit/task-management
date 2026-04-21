@@ -1,0 +1,345 @@
+html{overflow: hidden;}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #fff;
+    z-index: 19;
+    .toggle-btn{
+        cursor:pointer; 
+        width: 25px;
+        line-height: 35px;
+    }
+    .toggle-wrap {
+        position: absolute;
+        background: #fff;
+        right:1rem; 
+        top:44px;
+        border-radius: 4px;
+        width: 250px;
+        border: 1px solid #ccc;
+        text-align: left;
+        ul{
+            padding-left: 0px;
+            list-style-type: none;
+            margin-bottom: 0;
+            li{
+                    border-bottom: 1px solid #ccc;
+                    padding: 0px 10px;
+                    label{
+                        margin-bottom: 0;
+                        width: 80px;
+                        text-align: right;
+                        margin-right: 5px;
+                    }
+            }           
+        }
+         button{margin:5px 0;}
+    }
+}
+.navbar {
+    box-shadow: 0 0 5px #979191;
+}
+.navbar-brand,.navbar-brand:hover{color:#337680; font-weight: bold;}
+
+.main-wrapper{
+ 
+  .sidemenu{
+    background-color: #ffffff;
+    box-shadow: 0 0 5px #ede7e7ed;
+    width: 14rem;
+    float: left;
+    margin-top: 60px;
+    height: calc(100vh - 70px);
+    li {
+       padding: 5px 15px;
+       a{color: #000;}
+    }
+   li:has(a.active) {
+        background: #337680 !important;
+    }
+    a.active {
+    background: #337680;
+    color: #fff !important;
+}
+
+}
+ .wrapper{ 
+
+    > div{padding:0 !important;}
+     form{
+            box-shadow: 0 0 5px #979191;
+            border-radius: 4px;
+            padding: 16px !important;
+            margin-bottom: 16px;
+        }
+        h2 {
+            background: #337680;
+            padding:5px 16px;
+            font-size:18px;
+            color: #fff;
+            margin-bottom: 0 !important;
+            border-top-left-radius: 4px;
+            border-top-right-radius: 4px;
+        }
+        form, table{
+            padding: 10px 16px;
+        }
+        
+        table{
+                box-shadow: 0 0 5px #979191;
+                border: 0;  
+        }
+        margin-top: 4rem;
+        width: calc(100% - 14rem);
+        max-width: 100%;
+        float: left;
+        margin-top: 58px;
+        padding: 1rem; 
+        height: calc(100vh - 70px);
+        overflow: auto;
+      
+       .captionDiv{
+        text-align: left;
+         margin-bottom: 0.875rem;
+        
+         .lblName{ font-weight: bold;  color:#000;margin-bottom: 0;}
+         .required,.error{color: red; margin: 2px;}
+        }
+         select,  .s-textbox{width:100%; max-width: 100%; padding: 3px}
+         .react-datepicker-wrapper{width:100%; max-width: 100%;padding: 0;}
+         button{width: auto;}
+    }
+    table
+    {
+        width:100%; 
+        max-width: 100%;
+        thead{  
+            background: #337680;
+            color: #fff;
+        }
+        th,td{padding: 2px 5px;}
+                
+    }
+    .pagination {
+        justify-content: end;
+        margin: 8px 0;
+        button {
+            width: auto;
+            border: 1px solid #ccc;
+            padding: 5px 16px;
+            border-radius: 4px;
+            background: #fff;
+            &:hover{
+                background-color:#379bd2;
+                color:#fff;
+            }            
+        }
+        span{
+            line-height: 2;
+            padding: 0 16px;
+           }
+    }
+    .card-body{width: 30% !important; margin: 0 10px;    box-shadow: 0 0 5px #979191; border-radius: 4px;}
+    .userProfileUL{
+        li label{font-weight: bold;}
+    }
+    .editBtn, .deleteBtn{
+        padding: 4px 4px !important;
+        height: 25px;
+        line-height: 0;
+        margin-right: 2px;
+        width:25px  !important;
+    }
+    .btn {
+        padding: 4px 10px;
+        font-size: 14px;
+    }
+    .profileWrapper{
+            margin-top: 6px;
+            .card-header{
+                background: #337680;
+                padding: 5px 16px;
+                h4 {
+                    font-size: 1rem;
+                    font-weight: bold;
+                }
+            }
+            .card-body{margin: 20px;}
+            ul{
+                    list-style: none;
+                    border: 1px solid #ccc;
+                    padding: 0 !important;
+                    li {
+                        border-bottom: 1px solid #ccc;
+                        padding: 4px 16px;
+                        a{
+                            
+                            color:#14566e;
+                            font-size:16px;
+                            text-transform:capitalize;
+                            margin-bottom:10px;
+                        }
+                        &:last-child{ border-bottom: 0; }
+                    }
+                     label {
+                        width: 120px;
+                        text-align: right;
+                        margin-right: 10px;
+                    }
+                    }
+              
+    }
+    .dashboardWrapper{  
+          border: 1px solid #ccc;
+        border-radius: 4px;
+        .row{margin-left:0; margin-right: 0;}
+        .btn-success{color:#fff !important}
+        .card-pending .btn{background: #ffc107 !important; color:#333 !important; border-color: #ffc107  !important;}
+    }
+}
+.rightHeader{
+            display: flex;
+            width: calc(100% - 300px);
+            justify-content: right;
+            align-items: revert;
+           svg{color:#337680;font-size:1rem;}
+           > div{margin-right: 20px;}
+}
+.react-datepicker-popper{left: inherit !important; right: 0 !important;}
+
+.btn-secondary {
+    color: #fff;
+    background-color: #337680 !important;
+    border-color: #337680 !important;;
+    &:hover {
+        color: #333 !important;
+        background-color: #fff !important;
+        border: 1px solid #337680 !important;
+    }
+}
+.btn{padding: 2px 5px !important;}
+ol.breadscrumb {
+    padding: 0;
+    display: flex;
+    list-style: none;
+    li.breadscrumb-item { 
+        & a:after { 
+            content: "\f105";
+            padding: 0 5px;
+            font-family: 'FontAwesome';
+        }
+        a{    font-weight: 600;}
+    }
+}
+a { color: #337680 !important;}
+/* TABLE */
+.table-modern {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table-modern th {
+  background: #343a40;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.table-modern td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.table-modern tr:hover {
+  background-color: #f5f7fa;
+}
+
+/* STATUS BADGES */
+.badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.badge-pending {
+  background-color: #ffc107;
+}
+
+.badge-progress {
+  background-color: #0d6efd;
+}
+
+.badge-completed {
+  background-color: #28a745;
+}
+
+.badge-overdue {
+  background-color: #dc3545;
+}
+
+/* BUTTONS */
+.btn-modern {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background: #0d6efd;
+  color: white;
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-modern:hover {
+  opacity: 0.8;
+}
+
+/* DASHBOARD CARDS */
+.card-modern {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  text-align: center;
+  flex: 30% !important;
+}
+
+.card-modern h5 {
+  margin-bottom: 10px;
+}
+
+.card-modern p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* COLORS */
+.card-pending {
+  border-left: 5px solid #ffc107;
+}
+
+.card-completed {
+  border-left: 5px solid #28a745;
+}
+
+.card-progress {
+  border-left: 5px solid #0d6efd;
+}
+
+.card-overdue {
+  border-left: 5px solid #dc3545;
+}

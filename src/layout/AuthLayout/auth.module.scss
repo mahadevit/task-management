@@ -1,0 +1,38 @@
+ /***global classes*/
+.fullRow {
+  min-height: 100vh;
+}
+
+
+.loginLeftSide{
+    color: red;
+    background: url("../../images/background.jpg") no-repeat ;
+    background-position:100%;
+    background-size:cover;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.loginLeftSide h1{color: #fff;}
+
+.loginRightSide{
+    min-height: 100vh;
+    background: #fff;
+    display: flex;
+    justify-content: center;  
+    align-items: center;     
+    padding: 20px;
+    width: 400px;
+    margin: 14rem auto;
+    input{width:275px}
+    .changeWrap{
+        display: inline-block;
+        margin: 10px 0;
+    }
+    .loginForm{
+        display: flex;
+        align-items: center; 
+        justify-content: center;
+    }
+}

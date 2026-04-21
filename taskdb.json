@@ -1,0 +1,142 @@
+{
+  "users": [
+    {
+      "id": "ADM-001",
+      "username": "admin",
+      "role": "admin",
+      "email": "admin@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "EMP-001",
+      "username": "Rohit",
+      "password": "rohit",
+      "email": "rohit@gmail.com",
+      "role": "employee"
+    },
+    {
+      "id": "EMP-002",
+      "username": "vikas",
+      "password": "vikas",
+      "email": "vikas@gmail.com",
+      "role": "employee"
+    },
+    {
+      "id": "EMP-003",
+      "username": "Aniket",
+      "password": "aniket",
+      "email": "aniket@gmail.com",
+      "role": "employee"
+    },
+    {
+      "id": "EMP-004",
+      "username": "Dinesh",
+      "password": "dinesh",
+      "email": "dinesh@gmail.com",
+      "role": "employee"
+    },
+    {
+      "id": "ADM-002",
+      "username": "Krapa",
+      "password": "krapa",
+      "email": "krapa@gmail.com",
+      "role": "admin"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "task": "Design and Development",
+      "status": "pending",
+      "assignedto": "EMP-001",
+      "assignedate": "04/04/2026",
+      "duedate": "20/04/2026",
+      "projectId": "PROJ-002",
+      "projectname": "Airtel",
+      "description": "Developement",
+      "priority": "High"
+    },
+    {
+      "id": "TASK-002",
+      "task": "Design and development",
+      "status": "completed",
+      "assignedto": "EMP-002",
+      "assignedate": "02/04/2026",
+      "duedate": "06/04/2026",
+      "projectId": "PROJ-001",
+      "projectname": "JIO",
+      "description": "Login page design",
+      "priority": "High"
+    },
+    {
+      "id": "TASK-003",
+      "task": "Design and Development",
+      "status": "pending",
+      "assignedto": "EMP-001",
+      "assignedate": "05/04/2026",
+      "duedate": "06/04/2026",
+      "projectId": "PROJ-002",
+      "projectname": "Airtel",
+      "description": "login vaidation",
+      "priority": "High"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PROJ-001",
+      "projectname": "JIO",
+      "task": "Design and development",
+      "clientname": "Radha",
+      "startdate": "01/04/2026",
+      "enddate": "29/04/2026",
+      "status": "active"
+    },
+    {
+      "id": "PROJ-002",
+      "projectname": "Airtel",
+      "task": "Design and Development",
+      "clientname": "Mayur",
+      "startdate": "01/04/2026",
+      "enddate": "30/04/2026",
+      "status": "active"
+    },
+    {
+      "id": "PROJ-003",
+      "projectname": "BSNL",
+      "task": "Registration and Updation",
+      "clientname": "Sharma",
+      "startdate": "01/04/2026",
+      "enddate": "31/05/2026",
+      "status": "active"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NOTI-001",
+      "userid": "EMP-001",
+      "message": "New task assigned: Login Page",
+      "type": "task-assigned",
+      "taskId": "TASK-001",
+      "isRead": true,
+      "createdAt": "2026-04-05T10:00:00.000Z"
+    },
+    {
+      "id": "NOTI-002",
+      "userid": "ADM-001",
+      "message": "Login Page updated to completed by mahadev",
+      "type": "task-status-update",
+      "taskId": "TASK-001",
+      "isRead": true,
+      "createdAt": "2026-04-05T11:00:00.000Z"
+    },
+    {
+      "id": "NOTI-1775455110943",
+      "userid": "ADM-001",
+      "message": "Design and development updated to completed by vikas",
+      "type": "task-status-update",
+      "taskId": "TASK-002",
+      "isRead": true,
+      "createdAt": "2026-04-06T05:58:30.943Z"
+    }
+  ]
+}
