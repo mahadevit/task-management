@@ -79,6 +79,18 @@
       "projectname": "Airtel",
       "description": "login vaidation",
       "priority": "High"
+    },
+    {
+      "id": "TASK-004",
+      "task": "Design and Development",
+      "status": "pending",
+      "assignedto": "EMP-004",
+      "assignedate": "18/04/2026",
+      "duedate": "30/04/2026",
+      "projectId": "PROJ-002",
+      "projectname": "Airtel",
+      "description": "Product Page",
+      "priority": "High"
     }
   ],
   "projects": [
